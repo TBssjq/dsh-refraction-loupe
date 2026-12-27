@@ -3,7 +3,7 @@
 // The lens math and SVG filter pipeline are adapted from the MIT-licensed
 // Glass-Morphism project; see NOTICE.md and THIRD_PARTY.md.
 window.__ModuleLoader__.load({
-  id: '@local/refraction-loupe',
+  id: 'dsh-refraction-loupe',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

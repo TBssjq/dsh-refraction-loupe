@@ -1,9 +1,9 @@
 {
-  "name": "@local/refraction-loupe",
+  "name": "dsh-refraction-loupe",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "type": "module",
-  "description": "A movable optical loupe and blue liquid-glass theme for DeepSeek Harness Web.",
+  "description": "Blue liquid glass theme and refraction loupe for DeepSeek Harness Web.",
   "repository": {
     "type": "git",
     "url": "https://github.com/TBssjq/dsh-refraction-loupe.git"
@@ -26,7 +26,9 @@
     "icon.svg"
   ],
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
     "client": {
       "platform": "web",
       "immediately": true,
