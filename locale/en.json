@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Refraction loupe · Blue liquid glass",
+    "description": "Applies a DeepSeek-blue liquid-glass theme across DSH: every button, input, switch, tab, card, sidebar, composer, menu and dialog gets frosted glass highlights, and a draggable refraction loupe button is added to the sidebar footer. In Chromium the loupe locally refracts and magnifies the page with an SVG displacement map; other browsers show a frosted fallback. Settings include magnification strength, frost and color saturation. No page text is read, no screenshots are taken, and nothing is persisted."
+  }
+}

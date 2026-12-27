@@ -1,0 +1,3 @@
+- insert:
+    - id: refraction-loupe
+      name: '@local/refraction-loupe'
