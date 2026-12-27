@@ -4,6 +4,11 @@
   "private": true,
   "type": "module",
   "description": "A movable optical loupe and blue liquid-glass theme for DeepSeek Harness Web.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TBssjq/dsh-refraction-loupe.git"
+  },
+  "homepage": "https://github.com/TBssjq/dsh-refraction-loupe#readme",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
